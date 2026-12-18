@@ -1,0 +1,12 @@
+<style>
+	body {font:11pt "Tempus Sans ITC","Comic Sans MS",Helvetica,Arial,sans-serif;color:white;background:#606060}
+	.system {color: #faa}
+	.expansion {font:bold 11pt "Tempus Sans ITC","Comic Sans MS",Helvetica,Arial,sans-serif;color: #c0e0ff}
+	.intro {font-size:12pt}
+	.level {font-weight:bold;font-size:14pt}
+	.battle {font-style:italic}
+	.attack {font-weight:bold}
+	.defeat {font-weight:bold}
+	.die {font-weight:bold;font-size:14pt}
+	.break {font-weight:bold;font-style:italic;margin-left:2em}
+</style>

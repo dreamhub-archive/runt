@@ -1,0 +1,79 @@
+fire
+	name = "scroll of fire"
+	text = "<font color=#CA8>&#230;"
+	icon = "scrolls"
+	m = list("You read ", null, " read ", null)
+	j = 1
+	r = 1
+	ef = object()
+		w = 1
+		s = list("hp")
+		g = list("hp"=4)
+		e = list("hp"=1)
+		k = list("hp"=-4)
+		xn = "!"
+		o = list("You catch fire", null, " catches fire", null)
+		text = "<font color=#F00>*<font color=#F80>&amp;<font color=#FF0>%"
+		icon = "effects"
+		icon_state = "fireball"
+		layer = 10
+weakness
+	name = "scroll of inflict weakness"
+	text = "<font color=#CA8>&#230;"
+	icon = "scrolls"
+	m = list("You read ", null, " read ", null)
+	j = 1
+	r = 1
+	ef = object()
+		w = "4d20"
+		rv = list("w")
+		s = list("st")
+		g = list("st"="2+-1")
+		e = list("st"=1)
+		k = list("st"=-2)
+		o = list("You suddenly feel weaker", "You regain your strength", " weakens", " seems less weak now")
+confusion
+	name = "scroll of cause confusion"
+	text = "<font color=#CA8>&#230;"
+	icon = "scrolls"
+	m = list("You read ", null, " read ", null)
+	j = 1
+	r = 1
+	ef = object()
+		w = "4d20"
+		rv = list("w")
+		s = list("dx")
+		g = list("dx"="2+-1")
+		e = list("dx"=1)
+		k = list("dx"=-2)
+		o = list("You suddenly feel clumsier", "Your composure returns", " seems confused", " appears less confused")
+powerlessness
+	name = "scroll of powerlessness"
+	text = "<font color=#CA8>&#230;"
+	icon = "scrolls"
+	m = list("You read ", null, " read ", null)
+	j = 1
+	r = 1
+	ef = object()
+		w = "4d20"
+		rv = list("w")
+		s = list("D")
+		g = list("D"="2+-1")
+		e = list("D"=1)
+		k = list("D"=-1)
+		o = list("You suddenly feel less powerful", "Your power returns", " seems less powerful", " appears as powerful as before")
+ineptitude
+	name = "scroll of ineptitude"
+	text = "<font color=#CA8>&#230;"
+	icon = "scrolls"
+	m = list("You read ", null, " read ", null)
+	j = 1
+	r = 1
+	ef = object()
+		w = "4d20"
+		rv = list("w")
+		s = list("h")
+		g = list("h"="2+-1")
+		e = list("h"=1)
+		k = list("h"=-1)
+		o = list("You suddenly feel clumsy", "Your motor skills return", " seems clumsy", " looks steadier")

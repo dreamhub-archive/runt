@@ -1,0 +1,184 @@
+G = list(\
+// 1; long var names
+list("gender","suffix","icon_state","client","density","contents"),
+// 2; quest item tag
+"Amulet of Dantom",
+
+// 3; null
+" gold pieces",
+// 4; generic savefile end
+".sav",
+
+// 5-6; autojoin stuff
+list(1,2,4,5,6,8,9,10),
+list(1,16,0,4,2,8,0,64,128,32),
+
+// 7; savefile paths
+list("/T","/t/","/i","/m","/d","minlevel","maxlevel","icon","icon_state","type","/decor"),
+// 8; .dmi extension
+".dmi",
+
+// 9; rooms dir (copy of index 42)
+"rooms/",
+// 10; stat names and defaults
+list("hp"="HP","st"="Strength","dx"="Dexterity","ac"="AC","v"="Level"),
+// 11; max stat names and defaults
+list("hp"=10),
+
+// 12; 47-state joining with flags=list[flags+1] (equvalent of flags&=(flags<<7|flags>>1)&flags<<1|85)
+list(0,1,0,1,4,5,4,7,0,1,0,1,4,5,4,7,16,17,16,17,20,21,20,23,16,17,16,17,28,29,28,31,0,1,0,1,4,5,4,7,0,1,0,1,4,5,4,7,16,17,16,17,20,21,20,23,16,17,16,17,28,29,28,31,64,65,64,65,68,69,68,71,64,65,64,65,68,69,68,71,80,81,80,81,84,85,84,87,80,81,80,81,92,93,92,95,64,65,64,65,68,69,68,71,64,65,64,65,68,69,68,71,112,113,112,113,116,117,116,119,112,113,112,113,124,125,124,127,0,1,0,1,4,5,4,7,0,1,0,1,4,5,4,7,16,17,16,17,20,21,20,23,16,17,16,17,28,29,28,31,0,1,0,1,4,5,4,7,0,1,0,1,4,5,4,7,16,17,16,17,20,21,20,23,16,17,16,17,28,29,28,31,64,193,64,193,68,197,68,199,64,193,64,193,68,197,68,199,80,209,80,209,84,213,84,215,80,209,80,209,92,221,92,223,64,193,64,193,68,197,68,199,64,193,64,193,68,193,68,199,112,241,112,241,116,245,116,247,112,241,112,241,124,253,124,255),
+
+// 13; weapon slot
+"weapon",
+
+// 14; sounds
+list("sounds/punch.wav","sounds/punch2.wav","sounds/thwap.wav","sounds/whish.wav","sounds/level.wav"),
+
+// 15; "Room"
+"Room",
+// 16; "Gold"
+"Gold",
+
+// 17; "d" list offset in room file matching flip
+list(1,6,0,11,0,0,0,16,0,0,0,0,0,0,0,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36),
+
+// 18-19; dir offsets
+list(0,0,0,1,1,1,0,-1,-1,-1),
+list(1,-1,0,0,1,-1,0,0,1,-1),
+
+// 20; Inventory tab
+"Inventory",
+
+// 21; diagonal dirs for dead-end room construction
+list(5,6,9,10),
+// 22; cardinal dirs
+list(1,2,4,8),
+
+null,
+
+// 24; styles
+list("<span class=battle>\...","<span class=defeat>\...","<span class=level>\...","<span class=break>\..."),
+
+// 25-27; level message
+"Welcome to level ",null," reaches level ",
+
+null,null,
+
+// 30-33; map JavaScript
+{"<html><head>
+<title>Dungeons of Pique</title>
+<style>
+body {font:11pt "Tempus Sans ITC","Comic Sans MS",Helvetica,Arial,sans-serif;color:white;background:#606060;word-spacing:0.2em}
+td.box1, td.box2, td.box3, td.box4, td.box5, td.box6, td.box7, td.box8, td.box9, td.box10, td.box11, td.box12, td.box13, td.box14, td.box15 {font:6pt "Trebuchet MS",Helvetica,Arial,sans-serif;width:2.5em;height:1.5em;background=#999;border:1px solid black;text-align:center}
+td.box1, td.box3, td.box5, td.box7, td.box9, td.box11, td.box13, td.box15 {border-top:none}
+td.box2, td.box3, td.box6, td.box7, td.box10, td.box11, td.box14, td.box15 {border-bottom:none}
+td.box4, td.box5, td.box6, td.box7, td.box12, td.box13, td.box14, td.box15 {border-right:none}
+td.box8, td.box9, td.box10, td.box11, td.box12, td.box13, td.box14, td.box15 {border-left:none}
+</style>
+<script language="JavaScript">
+var minx=0, maxx=0, miny=0, maxy=0, x=0, y=0, xy;
+var sq = new Array;
+var ex = new Array;
+var ch;
+var undefined;
+function FillArray(x,y,d) {xy=""+x+","+y;if(sq[xy]==null||ch)sq[xy]=ch;if(d)ex[xy]=d;if(x<minx)minx=x;if(x>maxx)maxx=x;if(y<miny)miny=y;if(y>maxy)maxy=y;}
+
+ch = "style='color:black;background:#cc3'";
+FillArray(0,0);
+ch = "style='color:black;background:#ccc'";
+FillArray("},{");
+ch = 0;
+FillArray("},{");
+FillArray("},{"0,0);
+
+document.writeln("<center><table cellspacing=0 cellpadding=0>");
+for(y=maxy;y>=miny;--y) {
+    document.write("<tr style='height:1.5em'>");
+    var span=0;
+    for(x=minx;x<=maxx;++x) {
+        xy=""+x+","+y;
+        var s = sq[xy];
+        if(s==null) ++span;
+        else {
+            if(span) {document.write("<td colspan="+span+">&nbsp;</td>"); span=0;}
+            document.write("<td class=box"+ex[xy]+(s?" "+s:"")+">"+(s?xy:"&nbsp;")+"</td>");
+        }
+    }
+    if(span) document.write("<td colspan="+span+">&nbsp;</td>");
+    document.writeln("</tr>");
+}
+document.writeln("</table></center>");
+</script>
+</head><body>
+</body></html>"},
+// end of map JavaScript
+
+// 34; map popup
+"window=map;size=400x400",
+
+// 35; player file
+"chars/players",
+
+// 36; quest artifact
+"items/quest",
+
+// 37-39: monsters/items files
+"monsters/monsters","monsters/monsters.sav","items/items.sav",
+
+// 40-45; template directories
+"icons/","chars/","rooms/","monsters/","items/","decor/",
+
+null,null,null,null,
+
+// 50; game welcome message
+{"<span class=intro><b>Welcome to the Dungeons of Pique.</b>
+Your task, adventurer, is to recover the <b>Amulet of Dantom</b> and return it to where you began. Good luck!
+"},
+
+// 51-54; end of game
+"You explored "," room"," and vanquished "," creature",
+
+// 55; game win
+{"<span class=win><b>You have recovered the Amulet of Dantom and won the game!</b>
+You return to the surface with a nest egg of "},
+
+null,null,null,
+
+// 59; equipment breakage
+" breaks!",
+
+// 60; battle/equipment messages
+"<span class=attack>You miss ",
+"<span class=attack>You hit ",
+"<span class=attack>You score an excellent hit on ",
+"You pick up ",
+"You drop ",
+"You equip ",
+"You unequip ",
+"Your ",
+"<span class=defeat>You have defeated ",
+"<span class=die>You have died",
+
+" misses you.",
+" hits you.",
+" scores an excellent hit on you.",
+null,
+null,
+null,
+null,
+null,
+" has defeated you.",
+null,
+
+" misses ",
+" hits ",
+" scores an excellent hit on ",
+" picks up ",
+" drops ",
+" equips ",
+" unequips ",
+"'s ",
+" has defeated ",
+" dies."
+
+)

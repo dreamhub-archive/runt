@@ -1,0 +1,8 @@
+gold
+	type = /obj/t/g
+	text = "<font color=#FF0>$"
+	us = 0
+	name = " gold pieces"
+	g = "3d60"
+	icon = "gold"
+	rv = list("g")

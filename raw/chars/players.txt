@@ -1,0 +1,58 @@
+male
+	text = "<font color=#FFF>@"
+	icon = "player"
+	icon_state = "male"
+	st = 5
+	dx = 5
+	ac = 2
+	contents = list(object(.0))
+		.0
+			type = /obj/t
+			name = "mace"
+			icon = "weapons"
+			sl = "weapon"
+			suffix = "weapon"
+			icon_state = "mace"
+			d = "1d4"
+			w = "3d60"
+			rv = list("w")
+	e = list("weapon" = object(../contents/.0))
+	s = list("hp"="HP","st"="Strength","dx"="Dexterity","ac"="AC","v"="Level")
+	mh = 16
+	d = "1d2"
+	v = 1
+	xn = 20
+	m = list()
+	w = 0
+female
+	text = "<font color=#FFF>@"
+	icon = "player"
+	icon_state = "female"
+	st = 5
+	dx = 5
+	ac = 2
+	contents = list(object(/male/contents/.0))
+	e = list("weapon" = object(/male/contents/.0))
+	s = list("hp"="HP","st"="Strength","dx"="Dexterity","ac"="AC","v"="Level")
+	mh = 16
+	d = "1d2"
+	v = 1
+	xn = 20
+	m = list()
+	w = 0
+neuter
+	text = "<font color=#FFF>@"
+	icon = "player"
+	icon_state = "neuter"
+	st = 5
+	dx = 5
+	ac = 2
+	contents = list(object(/male/contents/.0))
+	e = list("weapon" = object(/male/contents/.0))
+	s = list("hp"="HP","st"="Strength","dx"="Dexterity","ac"="AC","v"="Level")
+	mh = 16
+	d = "1d2"
+	v = 1
+	xn = 20
+	m = list()
+	w = 0

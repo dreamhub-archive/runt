@@ -1,0 +1,35 @@
+"a" = (/turf{icon = 'icons/surface.dmi'; icon_state = "mountains"; text = "<font color=#888 bgcolor=#444>^"},/area)
+"b" = (/turf{icon = 'icons/surface.dmi'; icon_state = "tree2"; text = "<font color=#252 bgcolor=#0c0>Y"},/area)
+"c" = (/turf{icon = 'icons/surface.dmi'; icon_state = "tree3"; text = "<font color=#642 bgcolor=#0c0>Y"},/area)
+"d" = (/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"e" = (/turf{icon = 'icons/surface.dmi'; icon_state = "tree1"; text = "<font color=#080 bgcolor=#0c0>Y"},/area)
+"f" = (/turf{icon = 'icons/surface.dmi'; icon_state = "cave mouth"; text = "<font bgcolor=#111> "},/area)
+"g" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "rancher"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"h" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "fighter"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"i" = (/obj{icon = 'icons/gold.dmi'; name = "gold"; text = "<font color=#ff0>$"}, /turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"j" = (/turf{tag = "w"; icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"k" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "farmer2"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"l" = (/obj{icon = 'icons/quest.dmi'; text = "<font color=#55F>&#167;"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"m" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "farmer"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"n" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "child"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"o" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "merchant"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"p" = (/obj{name = "person"; text = "<font color=#840>@"; icon = 'icons/people.dmi'; icon_state = "fighter2"},/turf{icon = 'icons/surface.dmi'; icon_state = "grass"; text = "<font bgcolor=#0c0> "},/area)
+"q" = (/turf{icon = 'icons/surface.dmi'; icon_state = "tree1"; text = "<font color=#080 bgcolor=#0c0>Y"},/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaa
+aaaaabcbbaaaaaa
+aaaabbbdddddaaa
+aaabbdddbddddaa
+aadddddddedddaa
+aadddcdddddddda
+addddddfdgdbdda
+addedhijdddddea
+adddkdliidmndba
+abdddodddpdddbe
+beddddddcddddeb
+bbeddddddddbdbb
+cbbddbdddddddbb
+bebddddddddebce
+qbbbeddddebbebb
+"}

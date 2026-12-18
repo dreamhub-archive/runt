@@ -1,0 +1,92 @@
+dagger
+	name = "dagger"
+	text = "<font color=#AAA>\["
+	icon = "weapons"
+	icon_state = "dagger"
+	d = "1d2"
+	h = 1
+	sl = "weapon"
+	s = list("h")
+	w = "10d30"
+	rv = list("w")
+mace
+	name = "mace"
+	text = "<font color=#888>\["
+	icon = "weapons"
+	icon_state = "mace"
+	d = "1d4"
+	sl = "weapon"
+	w = "9d30"
+	rv = list("w")
+broadsword
+	name = "broadsword"
+	text = "<font color=#AAA>\["
+	icon = "weapons"
+	icon_state = "broadsword"
+	d = "1d6"
+	sl = "weapon"
+	w = "8d30"
+	rv = list("w")
+longsword
+	name = "longsword"
+	text = "<font color=#AAA>\["
+	icon = "weapons"
+	icon_state = "longsword"
+	d = "1d8"
+	sl = "weapon"
+	w = "7d30"
+	rv = list("w")
+club
+	name = "club"
+	text = "<font color=#888>\["
+	icon = "weapons"
+	icon_state = "club"
+	d = "2d2+-1"
+	h = 1
+	sl = "weapon"
+	s = list("h")
+	w = "3d30"
+	rv = list("w")
+hammer
+	name = "hammer"
+	text = "<font color=#888>\["
+	icon = "weapons"
+	icon_state = "hammer"
+	d = "4d4"
+	h = -2
+	sl = "weapon"
+	w = "9d30"
+	rv = list("w")
+	s = list("h")
+iron_club
+	name = "iron club"
+	text = "<font color=#888>\["
+	icon = "weapons"
+	icon_state = "iron club"
+	d = "2d4"
+	h = -1
+	sl = "weapon"
+	s = list("h")
+	w = "4d30"
+	rv = list("w")
+axe
+	name = "axe"
+	text = "<font color=#AAA>\["
+	icon = "weapons"
+	icon_state = "axe"
+	d = "2d6"
+	h = 1
+	sl = "weapon"
+	s = list("h")
+	w = "4d30"
+	rv = list("w")
+scimitar
+	name = "scimitar"
+	text = "<font color=#AAA>\["
+	icon = "weapons"
+	icon_state = "scimitar"
+	d = "1d4+1"
+	h = 1
+	sl = "weapon"
+	w = "6d30"
+	rv = list("w")

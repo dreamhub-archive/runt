@@ -1,0 +1,50 @@
+// NSEW sections, followed by exit dir flags
+d = list(\
+	1,1,1,0,7,      // normal orientation
+	1,1,0,1,11,     // horizontal flip
+	1,1,1,0,7,      // vertical flip
+	1,1,0,1,11,     // 180° rotation
+	0,1,1,1,14,     // swap SW/NE corners
+	0,1,1,1,14,     // rotate CW
+	1,0,1,1,13,     // rotate CCW
+	1,0,1,1,13,     // swap NW/SE corners
+	3)
+
+decor = list("decor/bones" = "2d6+-10")
+
+// monsters
+m = "1d3"
+
+// items
+i = "1d3+-1"
+
+t
+	w
+		name = "wall"
+		text = "<font color=#777 bgcolor=#555>#"
+		density = 1
+		j = 1
+		k = "cave_stone"
+		icon = "cave_stone"
+	a
+		name = "floor"
+		text = "<font bgcolor=#222> "
+		icon = "cave_stone"
+
+T = {"\
+wwwwwaaaaawwwww
+wwwwwaaaaaaawww
+wwwwaaaaaaaaaww
+wwwaaaaaaaaaaww
+wwwaaaaaaaaaaww
+wwwaaaaaaaaaaaa
+wwaaaaaaaaaaaaa
+wwaaaaaaaaaaaaa
+wwaaaaaaaaaaaaa
+wwaaaaaaaaaaaaa
+wwwaaaaaaaaawww
+wwwaaaaaaaawwww
+wwwwaaaaaaawwww
+wwwwwaaaaawwwww
+wwwwwaaaaawwwww
+"}

@@ -1,0 +1,99 @@
+strength
+	name = "ring of strength"
+	text = "<font color=#ff0>o"
+	icon = "rings"
+	icon_state = list("0,2", "1,2", "2,2", "0,3", "1,3", "2,3", "3,3", "4,3", "5,3", "6,3", "7,3", "0,4", "1,4", "2,4", "3,4", "4,4", "5,4", "6,4", "7,4")
+	st = "1d4"
+	s = list("st")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel stronger", "Your strength ebbs", " looks suddenly stronger", " seems less threatening now")
+	w = "10d60"
+	rv = list("w")
+	sl = "ring"
+dexterity
+	name = "ring of dexterity"
+	text = "<font color=#ff0>o"
+	icon = "rings"
+	icon_state = list("0,2", "1,2", "2,2", "0,3", "1,3", "2,3", "3,3", "4,3", "5,3", "6,3", "7,3", "0,4", "1,4", "2,4", "3,4", "4,4", "5,4", "6,4", "7,4")
+	dx = "1d4"
+	s = list("dx")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel more agile", "Your quickness fades", " seems a bit faster", " slows down")
+	w = "10d60"
+	rv = list("w")
+	sl = "ring"
+power
+	name = "ring of power"
+	text = "<font color=#ff0>o"
+	icon = "rings"
+	icon_state = list("0,2", "1,2", "2,2", "0,3", "1,3", "2,3", "3,3", "4,3", "5,3", "6,3", "7,3", "0,4", "1,4", "2,4", "3,4", "4,4", "5,4", "6,4", "7,4")
+	D = "1d4"
+	s = list("D")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel powerful", "Your power wanes", " looks suddenly more powerful", " seems less threatening now")
+	w = "8d60"
+	rv = list("w")
+	sl = "ring"
+protection
+	name = "ring of protection"
+	text = "<font color=#ff0>o"
+	icon = "rings"
+	icon_state = list("0,2", "1,2", "2,2", "0,3", "1,3", "2,3", "3,3", "4,3", "5,3", "6,3", "7,3", "0,4", "1,4", "2,4", "3,4", "4,4", "5,4", "6,4", "7,4")
+	ac = "2d2"
+	s = list("ac")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel like you have a thicker hide", "You feel a little naked", " looks hard to hurt", " seems easier to hurt")
+	w = "10d60"
+	rv = list("w")
+	sl = "ring"
+striking
+	name = "ring of striking"
+	text = "<font color=#ff0>o"
+	icon = "rings"
+	icon_state = list("0,2", "1,2", "2,2", "0,3", "1,3", "2,3", "3,3", "4,3", "5,3", "6,3", "7,3", "0,4", "1,4", "2,4", "3,4", "4,4", "5,4", "6,4", "7,4")
+	h = "2d2"
+	s = list("h")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel confident", "You feel less confident", " seems to have a keener eye", " seems less certain how to hit you")
+	w = "8d60"
+	rv = list("w")
+	sl = "ring"
+life
+	name = "amulet of life"
+	text = "<font color=#aaf>&161;"
+	icon = "amulets"
+	icon_state = list("0,0", "1,0", "2,0", "3,0", "4,0", "5,0", "6,0", "7,0", "0,1", "1,1", "2,1", "3,1", "4,1", "5,1", "6,1", "7,1")
+	hp = 12
+	mh = 12
+	s = list("hp", "mh")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel much more alive", "You feel diminished", " seems much more alive", " seems diminished")
+	w = "4d60"
+	rv = list("w")
+	sl = "amulet"
+brilliance
+	name = "amulet of brilliance"
+	text = "<font color=#aaf>&161;"
+	icon = "amulets"
+	icon_state = list("0,0", "1,0", "2,0", "3,0", "4,0", "5,0", "6,0", "7,0", "0,1", "1,1", "2,1", "3,1", "4,1", "5,1", "6,1", "7,1")
+	v = 1
+	xn = 20
+	s = list("v", "xn")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel very wise", "You feel like a fool", " seems more intelligent", " seems dumbfounded")
+	w = "4d60"
+	rv = list("w")
+	sl = "amulet"
+haste
+	name = "amulet of haste"
+	text = "<font color=#aaf>&161;"
+	icon = "amulets"
+	icon_state = list("0,0", "1,0", "2,0", "3,0", "4,0", "5,0", "6,0", "7,0", "0,1", "1,1", "2,1", "3,1", "4,1", "5,1", "6,1", "7,1")
+	dx = 2
+	h = 2
+	s = list("dx", "h")
+	m = list("You wear ", "You remove", " wears ", " removes ")
+	o = list("You feel quicker", "You feel slower", " looks quicker", " looks slower")
+	w = "4d60"
+	rv = list("w")
+	sl = "amulet"

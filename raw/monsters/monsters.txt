@@ -1,0 +1,291 @@
+blue_slime
+	minlevel = 1
+	maxlevel = 3
+	name = "blue slime"
+	text = "<font color=#00F>S"
+	d = "1d2"
+	st = 3
+	dx = 3
+	ac = 2
+	s = list("xp")
+	mh = "1d6"
+	rv = list("mh")
+	v = 1
+	xp = "1d2"
+	icon = "monsters"
+	icon_state = "blue slime"
+	k = list(object(.0) = "1d6+-4")
+		.0
+			type = /mob
+			f = "monsters/monsters"
+			t = "blue_slime"
+red_slime
+	minlevel = 2
+	maxlevel = 7
+	name = "red slime"
+	text = "<font color=#F00>S"
+	d = "1d2"
+	st = 3
+	dx = 5
+	ac = 2
+	mh = "1d8"
+	rv = list("mh")
+	v = 2
+	xp = 3
+	icon = "monsters"
+	icon_state = "red slime"
+	layer=4.01
+	k = list(object(.0) = "1d4+-3", object(.1) = "1d6+-2")
+		.0
+			type = /mob
+			f = "monsters/monsters"
+			t = "red_slime"
+		.1
+			type = /mob
+			f = "monsters/monsters"
+			t = "blue_slime"
+green_slime
+	minlevel = 4
+	maxlevel = 11
+	name = "green slime"
+	text = "<font color=#0A0>S"
+	d = "2d2"
+	st = 4
+	dx = 5
+	ac = 3
+	mh = "2d6"
+	rv = list("mh")
+	v = 3
+	xp = 5
+	icon = "monsters"
+	icon_state = "green slime"
+	layer=4.02
+	k = list(object(.0) = "1d4+-3", object(.1) = "1d6+-2")
+		.0
+			type = /mob
+			f = "monsters/monsters"
+			t = "green_slime"
+		.1
+			type = /mob
+			f = "monsters/monsters"
+			t = "red_slime"
+purple_slime
+	minlevel = 6
+	maxlevel = 18
+	name = "purple slime"
+	text = "<font color=#A0A>S"
+	d = "2d4"
+	st = 4
+	dx = 5
+	ac = 3
+	mh = "2d8"
+	rv = list("mh")
+	v = 4
+	xp = 8
+	icon = "monsters"
+	icon_state = "purple slime"
+	layer=4.03
+	k = list(object(.0) = "1d4+-3", object(.1) = "1d6+-2")
+		.0
+			type = /mob
+			f = "monsters/monsters"
+			t = "purple_slime"
+		.1
+			type = /mob
+			f = "monsters/monsters"
+			t = "green_slime"
+rat
+	minlevel = 1
+	maxlevel = 4
+	name = "rat"
+	text = "<font color=#A74>R"
+	d = "1d4"
+	st = 3
+	dx = 6
+	ac = 2
+	mh = "1d8"
+	rv = list("mh")
+	v = 2
+	xp = 3
+	icon = "monsters"
+	icon_state = list("rat1", "rat2", "rat3")
+turtle
+	minlevel = 2
+	maxlevel = 6
+	name = "turtle"
+	text = "<font color=#0A0>t"
+	d = "2d2"
+	st = 5
+	dx = 2
+	ac = 7
+	v = 3
+	xp = 6
+	mh = "3d4"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "turtle"
+beetle
+	minlevel = 2
+	maxlevel = 7
+	name = "beetle"
+	text = "<font color=#888>B"
+	d = "2d3"
+	st = 6
+	dx = 3
+	ac = 4
+	v = 3
+	xp = 5
+	mh = "2d6"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "beetle"
+spider
+	minlevel = 5
+	maxlevel = 12
+	name = "spider"
+	text = "<font color=#888>S"
+	d = "2d4"
+	st = 6
+	dx = 5
+	ac = 4
+	v = 4
+	xp = 8
+	mh = "2d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "spider"
+orc
+	minlevel = 4
+	maxlevel = 12
+	name = "orc"
+	text = "<font color=#E70>O"
+	d = "1d6"
+	st = 5
+	dx = 5
+	ac = 4
+	v = 4
+	xp = 7
+	e = list()
+	mh = "2d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = list("orc1", "orc2", "orc3")
+	k = list(object(.0)="1d4+-3", object(.1)="2d2+-2", object(.2)="1d6+-4")
+		.0
+			type = /obj/t/g
+			f = "items/gold"
+		.1
+			type = /obj/t
+			f = "items/weapons"
+			t = list("scimitar", "broadsword", "club", "mace")
+		.2
+			type = /obj/t
+			f = "items/armor"
+			t = list("chain_mail", "wooden_helmet", "iron_helmet", "shield")
+skeleton
+	minlevel = 5
+	maxlevel = 14
+	name = "skeleton"
+	text = "<font color=#eee>s"
+	d = "1d6"
+	st = 4
+	dx = 6
+	ac = 6
+	v = 5
+	xp = 9
+	e = list()
+	mh = "2d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = list("skeleton1", "skeleton2", "skeleton3")
+	k = list(object(.0)="1d6+-5", object(.1)="1d4+-3", object(.2)="1d6+-4", object(.3)="1d6+-5", object(.3)="1d8+-7")
+		.0
+			type = /obj/t/g
+			f = "items/gold"
+		.1
+			type = /obj/t
+			f = "items/weapons"
+			t = list("broadsword", "club", "mace", "dagger", "longsword")
+		.2
+			type = /obj/t
+			f = "items/armor"
+			t = list("chain_mail", "leather_hat", "wooden_helmet", "iron_helmet", "shield")
+		.3
+			type = /obj/t
+			f = "items/potions"
+		.4
+			type = /obj/t
+			f = "items/scrolls"
+troll
+	minlevel = 6
+	maxlevel = 16
+	name = "troll"
+	text = "<font color=#0A0>T"
+	d = "1d6"
+	D = 4
+	st = 9
+	dx = 3
+	ac = 8
+	v = 6
+	xp = 12
+	e = list()
+	mh = "3d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = list("troll1", "troll2", "troll3")
+	k = list(object(.0)="1d4+-3", object(.1)="1d2+-1", object(.2)="1d6+-4")
+		.0
+			type = /obj/t/g
+			f = "items/gold"
+		.1
+			type = /obj/t
+			f = "items/weapons"
+			t = list("hammer", "club", "mace", "iron_club", "axe")
+		.2
+			type = /obj/t
+			f = "items/armor"
+			t = list("chain_mail", "iron_helmet", "large shield")
+green_dragon
+	minlevel = 10
+	maxlevel = 18
+	name = "green dragon"
+	text = "<font color=#0A0>D"
+	d = "2d4+6"
+	st = 9
+	dx = 5
+	ac = 9
+	v = 7
+	xp = 12
+	mh = "3d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "green dragon"
+black_dragon
+	minlevel = 12
+	maxlevel = 19
+	name = "black dragon"
+	text = "<font color=#777>D"
+	d = "2d6+6"
+	st = 9
+	dx = 5
+	ac = 9
+	v = 7
+	xp = 15
+	mh = "3d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "black dragon"
+red_dragon
+	minlevel = 14
+	name = "red dragon"
+	text = "<font color=#A00>D"
+	d = "2d8+8"
+	st = 9
+	dx = 6
+	ac = 9
+	v = 7
+	xp = 20
+	mh = "3d8"
+	rv = list("mh")
+	icon = "monsters"
+	icon_state = "red dragon"

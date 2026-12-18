@@ -1,0 +1,11 @@
+quest
+	name = "the Amulet of Dantom"
+	text = "<font color=#55F>&#167;"
+	icon = "quest"
+	v = 1
+	xn = 20
+	mh = 6
+	s = list("v", "xn", "mh")
+	sl = "amulet"
+	m = list("You wear ", "You remove", " wears ", " removes ")
+		

@@ -1,0 +1,128 @@
+leather_armor
+	name = "leather armor"
+	text = "<font color=#A50>\]"
+	icon = "armor"
+	icon_state = "leather armor"
+	sl = "armor"
+	ac = 1
+	s = list("ac")
+	w = "18d60"
+	rv = list("w")
+	k = "is destroyed!"
+studded_leather_armor
+	name = "studded leather armor"
+	text = "<font color=#A50>\]"
+	icon = "armor"
+	icon_state = "studded leather armor"
+	sl = "armor"
+	ac = 2
+	s = list("ac")
+	w = "15d60"
+	rv = list("w")
+	k = "is destroyed!"
+chain_mail
+	name = "chain mail"
+	text = "<font color=#AAA>\]"
+	icon = "armor"
+	icon_state = "chain mail"
+	sl = "armor"
+	ac = 3
+	dx = -1
+	s = list("ac", "dx")
+	w = "12d60"
+	rv = list("w")
+scale_mail
+	name = "scale mail"
+	text = "<font color=#AAA>\]"
+	icon = "armor"
+	icon_state = "scale mail"
+	sl = "armor"
+	ac = 3
+	s = list("ac")
+	w = "10d60"
+	rv = list("w")
+plate_mail
+	name = "plate mail"
+	text = "<font color=#AAA>\]"
+	icon = "armor"
+	icon_state = "plate mail"
+	sl = "armor"
+	ac = 4
+	dx = -1
+	s = list("ac", "dx")
+	w = "9d60"
+	rv = list("w")
+shield
+	name = "shield"
+	text = "<font color=#888>\]"
+	icon = "armor"
+	icon_state = "shield"
+	sl = "shield"
+	ac = 1
+	s = list("ac")
+	w = "9d60"
+	rv = list("w")
+large_shield
+	text = "<font color=#A9A>\]"
+	name = "large shield"
+	icon = "armor"
+	icon_state = "large shield"
+	sl = "shield"
+	ac = 2
+	s = list("ac")
+	w = "8d60"
+	rv = list("w")
+leather_hat
+	name = "leather hat"
+	icon = "armor"
+	text = "<font color=#A50>\]"
+	icon_state = "leather hat"
+	sl = "head"
+	ac = 1
+	s = list("ac")
+	k = " is destroyed!"
+	w = "6d60"
+	rv = list("w")
+wooden_helmet
+	name = "wooden helmet"
+	text = "<font color=#840>\]"
+	icon = "armor"
+	icon_state = "wooden helmet"
+	sl = "head"
+	ac = 2
+	s = list("ac")
+	k = " is destroyed!"
+	w = "9d60"
+	rv = list("w")
+iron_helmet
+	name = "iron helmet"
+	text = "<font color=#AAA>\]"
+	icon = "armor"
+	icon_state = "iron helmet"
+	sl = "head"
+	ac = 2
+	s = list("ac")
+	w = "12d60"
+	rv = list("w")
+leather_gloves
+	name = "leather gloves"
+	text = "<font color=#A50>\]"
+	icon = "armor"
+	icon_state = "leather gloves"
+	sl = "hands"
+	ac = 1
+	s = list("ac")
+	w = "10d60"
+	rv = list("w")
+	k = " are destroyed!"
+gauntlets
+	name = "gauntlets"
+	text = "<font color=#AAA>\]"
+	icon = "armor"
+	icon_state = "gauntlets"
+	sl = "hands"
+	ac = 2
+	s = list("ac")
+	w = "10d60"
+	rv = list("w")
+	k = " break!"

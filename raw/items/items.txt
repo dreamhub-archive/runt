@@ -1,0 +1,8 @@
+
+i = list(
+	"items/gold","items/gold","items/gold","items/gold","items/gold","items/gold",
+	"items/weapons","items/weapons","items/weapons","items/weapons","items/weapons","items/weapons",
+	"items/armor","items/armor","items/armor","items/armor","items/armor","items/armor",
+	"items/potions","items/potions","items/potions","items/potions","items/potions","items/potions",
+	"items/scrolls","items/scrolls","items/scrolls","items/scrolls","items/scrolls","items/scrolls",
+	"items/jewelry")
