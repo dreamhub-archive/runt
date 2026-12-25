@@ -17,7 +17,7 @@ It has what the genre asks for — armour to wear, items to pick up, drop and us
 | **Contents** | 1 source file · 1 map · 15 icon sheets · 5 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/runt
+https://atomixentertainment.org/runt
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
